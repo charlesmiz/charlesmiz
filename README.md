@@ -36,11 +36,10 @@ A real-world management application focused on chorister records, attendance, fi
 - AI Integration: Gemini API
 - Tools: Git, GitHub, AI development tools
 
-### Background
-
-- B.Sc. Biochemistry (First Class Honours)
-- University of Ilorin
-- Learn2Earn AI-Native Full Stack Developer Fellow
+### Education and development
+- B.Sc. Biochemistry, First Class Honours — University of Ilorin (2025)
+- Learn2Earn AI-Native Full Stack Developer Fellow — selected July 2025; core programme commenced February 2026
+- NYSC Place of Primary Assignment: Ilorin Innovation Hub (learning placement)
 
 I'm interested in building useful software, learning through practical projects and collaborating with people solving meaningful problems.
 
